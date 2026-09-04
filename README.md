@@ -40,7 +40,7 @@ The project uses the **Iris Flower Dataset**, which contains measurements of iri
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/your-username/iris-flower-classification.git
+git clone https://github.com/ananya3498-cell/Iris-Flower-Classification.git
 ```
 
 2. Open the project folder in VS Code.
@@ -54,18 +54,7 @@ pip install -r requirements.txt
 4. Run the Python program:
 
 ```bash
-python main.py
-```
-
-## Project Structure
-
-```text
-iris-flower-classification/
-│
-├── main.py
-├── iris.csv
-├── requirements.txt
-└── README.md
+python iris_classification.py
 ```
 
 ## Result
